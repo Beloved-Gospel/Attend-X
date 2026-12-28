@@ -1,0 +1,1 @@
+ALTER TABLE "user" ADD COLUMN "sabify_refresh_token" text;

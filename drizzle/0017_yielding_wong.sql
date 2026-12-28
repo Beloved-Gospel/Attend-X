@@ -1,0 +1,1 @@
+ALTER TABLE "course_enrollment" ADD COLUMN "manually_overridden" boolean DEFAULT false NOT NULL;

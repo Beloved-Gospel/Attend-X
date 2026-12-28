@@ -1,0 +1,1 @@
+ALTER TABLE "user" RENAME COLUMN "jamb_number" TO "jamb_reg_no";

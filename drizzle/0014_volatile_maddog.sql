@@ -1,0 +1,2 @@
+ALTER TABLE "institution" ADD COLUMN "sabify_university_id" text;--> statement-breakpoint
+ALTER TABLE "institution" ADD CONSTRAINT "institution_sabify_university_id_unique" UNIQUE("sabify_university_id");

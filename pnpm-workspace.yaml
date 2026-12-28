@@ -1,0 +1,6 @@
+allowBuilds:
+  '@prisma/client': false
+  better-sqlite3: false
+  canvas: false
+  core-js: false
+  esbuild: true
